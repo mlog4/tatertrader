@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<content id="TaterTrade" name="TaterTrade (Classic v8.0.2 — X4 9.x compat fork)" description="Automated Trader Script by Ludsoe (v1-4) and DeadAirRT (v5-7), maintained for X4 9.x compatibility by mlog4. Two automated trade orders: TaterTrade (Ludsoe original, 54 params, granular control) and DeadTater (DA's variant, 21 params, queue-aware, fleet-aware). Includes per-faction rate-limited queue + lifetime profit tracking. Fixes profit tracking bug for TaterTrade order (was silently broken due to id mismatch) + memory leak in cleanup routine. Verified compatible with X4 9.0. See CHANGELOG.md. https://github.com/mlog4/tatertrader" author="Ludsoe (v1-4); DeadAirRT (v5-7); Claude — AI agent (Anthropic, Opus 4.8); mlog4 (9.x fork)" version="802" date="2026-07-25" save="0" enabled="1">
+	<dependency version="900"/>
+	<text language="7"  name="TaterTrade" description="Автоматический торговец. Форк mlog4 для совместимости с X4 9.x." author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="33" name="TaterTrade" description="Trader automatique. Fork mlog4 pour la compatibilité X4 9.x." author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="34" name="TaterTrade" description="Comerciante automatizado. Fork de mlog4 para compatibilidad con X4 9.x." author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="39" name="TaterTrade" description="Trader automatizzato. Fork mlog4 per la compatibilità con X4 9.x." author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="42" name="TaterTrade" description="Automatický obchodník. Fork mlog4 pro kompatibilitu s X4 9.x." author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="44" name="TaterTrade" description="Automated trader script. mlog4 fork for X4 9.x compatibility." author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="48" name="TaterTrade" description="Zautomatyzowany handlarz. Fork mlog4 dla kompatybilności z X4 9.x." author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="49" name="TaterTrade" description="Automatischer Händler. mlog4-Fork für X4 9.x-Kompatibilität." author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="55" name="TaterTrade" description="Comerciante automatizado. Fork do mlog4 para compatibilidade com X4 9.x." author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="81" name="TaterTrade" description="自動トレーダースクリプト。X4 9.x 対応の mlog4 フォーク。" author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="82" name="TaterTrade" description="자동 트레이더 스크립트. X4 9.x 호환을 위한 mlog4 포크." author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="86" name="TaterTrade" description="自动贸易脚本。为兼容 X4 9.x 的 mlog4 分支版本。" author="Ludsoe; DeadAirRT; mlog4"/>
+	<text language="88" name="TaterTrade" description="自動貿易腳本。為相容 X4 9.x 的 mlog4 分支版本。" author="Ludsoe; DeadAirRT; mlog4"/>
+</content>
